@@ -101,3 +101,13 @@ contract LocalWETH is LocalToken {
         emit Withdrawal(msg.sender, wad);
     }
 }
+
+/// @notice Stand-in for the TESSEL platform token on anvil and testnet only: a LocalToken whose holders can burn their own
+/// tokens, so `TesselBuyback` lowers the supply the same way it would with a burnable mainnet token.
+contract LocalBurnableToken is LocalToken {
+    constructor(string memory n, string memory s, address to, uint256 supply) LocalToken(n, s, 18, to, supply) {}
+
+    function burn(uint256 amount) external {
+        _burn(msg.sender, amount);
+    }
+}
