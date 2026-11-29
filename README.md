@@ -61,6 +61,28 @@ The first Dark Pool (v1, `0x9B14c7BE025329924c0B8874ace64d7deB9e13a3`, 28 Novemb
 
 Positions, charters and credit are deployed; the app shows them as coming soon until each is switched on.
 
+## Also deployed on Arbitrum One, Base, Ethereum and BNB Chain
+
+The hub, router, positions and charters have the same addresses as on Robinhood Chain:
+
+| Contract | Address |
+| --- | --- |
+| TesselHub | `0x75F5CcF1891167a96f338A850E3D92DeB766f38c` |
+| TesselRouter | `0x546848869D85b6da9F2a062303d98552cd41b58a` |
+| TesselEthRouter (native coin in and out) | `0x3443aD5cE2a4aB2ae921648cCd0325B61E90bA91` |
+| TesselPositions | `0xde4C15E7513bb06e50c508e1DcFa111590893ECe` |
+| TesselCharters | `0x80b023da132cefB5C035674C6AF478F7c841200D` |
+
+| Chain | Bin pool | Address |
+| --- | --- | --- |
+| Arbitrum One (42161) | WETH/USDC | [`0x62c40865F8cC924F6C8781c6be0796A99d3dD32B`](https://arbiscan.io/address/0x62c40865F8cC924F6C8781c6be0796A99d3dD32B) |
+| Base (8453) | WETH/USDC | [`0x983C55C112F31fD3B09743bedCf1463261f5f033`](https://basescan.org/address/0x983C55C112F31fD3B09743bedCf1463261f5f033) |
+| Ethereum (1) | WETH/USDC | [`0x3795c11f2F27C8B5CFaE02Fe4D6Ef3185a6be3d1`](https://etherscan.io/address/0x3795c11f2F27C8B5CFaE02Fe4D6Ef3185a6be3d1) |
+| BNB Chain (56) | WBNB/USDT | [`0x31109D68989086863eaf9B2E5eb11FC5Ed3f6439`](https://bscscan.com/address/0x31109D68989086863eaf9B2E5eb11FC5Ed3f6439) |
+
+Every contract on these chains is source-verified on Sourcify. Credit, the Dark Pool and private withdraw are on
+Robinhood Chain only.
+
 ## Buyback and burn
 
 `TesselBuyback` is set as the hub's fee recipient. It collects the protocol share of pool fees, sends a share (at most 50%)
