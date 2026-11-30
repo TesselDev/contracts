@@ -28,8 +28,8 @@ range and issue an ERC-20 share.
 ## Build and test
 
 ```bash
-git clone --recurse-submodules https://github.com/TesselDev/contracts
-cd contracts
+git clone --recurse-submodules https://github.com/TesselDev/tessel-contracts
+cd tessel-contracts
 forge build
 forge test
 ```
