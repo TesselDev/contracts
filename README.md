@@ -2,6 +2,8 @@
 
 Liquidity pools and LP tools on Robinhood Chain (chain 4663). Built on Robinhood Chain; an independent project.
 
+[![Tessel on HEY Research Lab](https://heyresearch.xyz/api/badge/tessel)](https://heyresearch.xyz/project/tessel?utm_source=badge&utm_medium=readme)
+
 Two pool types share one hub and one router. Bin pools keep liquidity in discrete price bins; range pools keep one fixed
 range and issue an ERC-20 share.
 
