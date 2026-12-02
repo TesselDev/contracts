@@ -56,6 +56,7 @@ forge test
 | ShieldedPool, 1,000 USDG | `0xd3537374eDdAA4f724aA1614f2a1F46677312C3A` |
 | WithdrawVerifier | `0xdbF770375ACC93b7aB06675f430c4453DFEE4Cec` |
 | TESSEL token | `0x9eE0ccb81756fa7EF4719a14B450A65b88e3Bb3E` |
+| TesselBuyback | `0xa14F3beB6A4762B494529Ae6Aa877cD69Da82e9D` |
 
 To compare the code at these addresses with this source, use [TesselDev/verify](https://github.com/TesselDev/verify).
 
@@ -63,7 +64,7 @@ The first Dark Pool (v1, `0x9B14c7BE025329924c0B8874ace64d7deB9e13a3`, 28 Novemb
 
 Positions, charters and credit are deployed; the app shows them as coming soon until each is switched on.
 
-## Also deployed on Arbitrum One, Base, Ethereum and BNB Chain
+## Also deployed on Arbitrum One, Base, Ethereum, BNB Chain and Elysium
 
 The hub, router, positions and charters have the same addresses as on Robinhood Chain:
 
@@ -81,6 +82,7 @@ The hub, router, positions and charters have the same addresses as on Robinhood 
 | Base (8453) | WETH/USDC | [`0x983C55C112F31fD3B09743bedCf1463261f5f033`](https://basescan.org/address/0x983C55C112F31fD3B09743bedCf1463261f5f033) |
 | Ethereum (1) | WETH/USDC | [`0x3795c11f2F27C8B5CFaE02Fe4D6Ef3185a6be3d1`](https://etherscan.io/address/0x3795c11f2F27C8B5CFaE02Fe4D6Ef3185a6be3d1) |
 | BNB Chain (56) | WBNB/USDT | [`0x31109D68989086863eaf9B2E5eb11FC5Ed3f6439`](https://bscscan.com/address/0x31109D68989086863eaf9B2E5eb11FC5Ed3f6439) |
+| Elysium (99901) | WHYPE/USDC | [`0xe64916E8dD4113Cc65036cc72eB76e5305EDf933`](https://elysium.kinetiq.xyz/address/0xe64916E8dD4113Cc65036cc72eB76e5305EDf933) |
 
 Every contract on these chains is source-verified on Sourcify. Credit, the Dark Pool and private withdraw are on
 Robinhood Chain only.
@@ -92,8 +94,10 @@ to a fixed treasury, and swaps the rest to TESSEL through registered Tessel pool
 the treasury, into a router swap back to itself, or to the burn; the owner has no withdraw. Buys are limited to keepers, with
 a per-token cap and a cooldown between buys.
 
-It runs on the Robinhood Chain test network (46630) at `0x91042702e75604Be85eaC5018818085994925D1b`. It is not on 4663 yet:
-it waits for the TESSEL token.
+It runs on Robinhood Chain (4663) at `0xa14F3beB6A4762B494529Ae6Aa877cD69Da82e9D` since 1 December 2026, as the hub's
+fee recipient. 20% of each buy goes to the treasury, a 2-of-3 Safe at `0xD5fdb78Cd3e54ba42b7cdA876F37C186a330Df21`; the
+rest buys TESSEL and burns it, at most one buy per hour. It is source-verified on Sourcify. The test network (46630) copy
+is at `0x91042702e75604Be85eaC5018818085994925D1b`.
 
 ## License
 
